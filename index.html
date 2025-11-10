@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GearStore - Trang chủ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root {
+      --main-red: #d70018;
+      --dark-bg: #1b1b1b;
+    }
+    body { background-color: #f9f9f9; font-family: 'Inter', sans-serif; }
+    .navbar { background: linear-gradient(90deg, #d70018, #ff4757); box-shadow: 0 3px 10px rgba(0,0,0,0.15); }
+    .navbar-brand { font-weight: 700; color: #fff !important; font-size: 1.6rem; letter-spacing: 0.5px; }
+    .nav-link { color: #fff !important; font-weight: 500; margin-right: 15px; transition: 0.3s; }
+    .nav-link:hover { text-decoration: underline; transform: translateY(-2px); }
+    .search-bar input { border-radius: 50px; padding-left: 40px; }
+    .search-bar .bi-search { position: absolute; left: 12px; top: 8px; color: gray; }
+    .banner img { width: 100%; border-radius: 14px; transition: transform .4s; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    .banner img:hover { transform: scale(1.02); }
+
+    .section-title { border-left: 5px solid var(--main-red); padding-left: 10px; font-weight: 700; color: var(--dark-bg); margin-bottom: 1.2rem; }
+    .product-card {
+      border: none; border-radius: 14px; overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1); transition: all .3s; background: #fff; position: relative;
+    }
+    .product-card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+    .product-card img { height: 230px; object-fit: cover; }
+    .product-card .card-body { background: #fff; }
+    .btn-buy {
+      background-color: var(--main-red); color: #fff; border: none;
+      border-radius: 8px; transition: 0.3s; font-weight: 600;
+    }
+    .btn-buy:hover { background-color: #b00014; transform: scale(1.05); }
+    .btn-detail {
+      background: #fff; color: var(--main-red); border: 1px solid var(--main-red);
+      border-radius: 8px; transition: 0.3s; font-weight: 600;
+    }
+    .btn-detail:hover { background: var(--main-red); color: #fff; }
+
+    .discount-badge {
+      position: absolute; top: 10px; right: 10px; background: #ff4757;
+      color: #fff; padding: 5px 10px; font-weight: 600;
+      border-radius: 6px; font-size: 0.85rem;
+    }
+
+    footer { background: var(--dark-bg); color: #ccc; padding: 40px 0; margin-top: 50px; }
+    footer h6 { color: #fff; font-weight: 700; margin-bottom: 12px; }
+    footer ul { list-style: none; padding-left: 0; }
+    footer ul li { margin-bottom: 6px; }
+    footer ul li a { color: #ccc; text-decoration: none; }
+    footer ul li a:hover { color: #fff; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">GearStore</a>
+      <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#navbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar">
+        <form class="search-bar position-relative mx-auto" style="width: 300px;">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" placeholder="Tìm kiếm sản phẩm...">
+        </form>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="">Sản phẩm</a></li>
+          <li class="nav-item"><a class="nav-link" href=""><i class="bi bi-cart3"></i> Giỏ hàng</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="container my-4">
+    <div class="banner">
+      <img src="images/banner.png" alt="GearStore Banner">
+    </div>
+  </div>
+
+  <!-- Sản phẩm nổi bật -->
+  <div class="container my-5">
+    <h4 class="section-title mb-4">🔥 Sản phẩm nổi bật</h4>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card product-card">
+          <span class="discount-badge">-10%</span>
+          <img src="images/TUF.jpg" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Laptop Gaming ASUS TUF</h6>
+            <p class="text-danger fw-semibold">26.990.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <span class="discount-badge">HOT</span>
+          <img src="images/chuotlogi.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Chuột Logitech G102</h6>
+            <p class="text-danger fw-semibold">490.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="images/phim.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Bàn phím Rapoo V500 Pro</h6>
+            <p class="text-danger fw-semibold">990.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+  <img src="images/tainghe.png" alt="" class="img-fluid object-fit-contain">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Tai nghe Logitech G435</h6>
+            <p class="text-danger fw-semibold">1.590.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="images/banphimaz.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Bàn phím có dây Razer BlackWidow V4 75% Phantom 
+
+</h6>
+            <p class="text-danger fw-semibold">5.390.000</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="images/manghinhasus.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Màn hình Acer KG240Y-X1 24" IPS 200Hz Gsync </h6>
+            <p class="text-danger fw-semibold">2.750.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="images/manhinh.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">Màn hình MSI MAG 274F 27" Rapid IPS 200Hz chuyên game</h6>
+            <p class="text-danger fw-semibold">3.090.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="images/case.png" alt="">
+          <div class="card-body text-center">
+            <h6 class="fw-bold">PC GVN Intel i3-12100F/ VGA RX 6500XT (Powered by ASUS)</h6>
+            <p class="text-danger fw-semibold">11.390.000₫</p>
+            <a href="product.html" class="btn btn-detail me-2">Xem chi tiết</a>
+            <a href="checkout.html" class="btn btn-buy">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h6>Về GearStore</h6>
+          <ul>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Tin tức công nghệ</a></li>
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Hỗ trợ khách hàng</h6>
+          <ul>
+            <li><a href="#">Hướng dẫn mua hàng</a></li>
+            <li><a href="#">Chính sách bảo hành</a></li>
+            <li><a href="#">Đổi trả & hoàn tiền</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Liên hệ</h6>
+          <ul>
+            <li><a href="#">Email: support@gearstore.vn</a></li>
+            <li><a href="#">Hotline: 1900 1234</a></li>
+            <li><a href="#">Địa chỉ: TP. Hồ Chí Minh</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light">
+      <p class="text-center small mb-0">© 2025 GearStore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
